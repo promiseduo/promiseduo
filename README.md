@@ -145,9 +145,9 @@ over 20+, under 13
 
 [kyle](https://github.com/desiredlife) , [axel](https://github.com/decayingcorpses) <-- loveliest couple that i love TwT 
 
-[shady](https://github.com/kaboodIe) , imaginarly (deleted her github sadly) <-- my cool trio ^3^
+[shady](https://github.com/fIameknight) , imaginarly (deleted her github sadly) <-- my cool trio ^3^
 
-[elliot](https://github.com/elliot-builder-fictkin) , [putri](https://github.com/iam-mygfbunny) , [enzo](https://github.com/weirdoses) , [wumble](https://github.com/tirgery123) <-- kwel people (✿◕‿◕)
+[elliot](https://github.com/elliot-builder-fictkin) , [putri](https://github.com/iam-mygfbunny) , [enzo](https://github.com/weirdoses) , [wumble](https://github.com/tirgery123) , [willow](https://github.com/W1llL0) <-- kwel people (✿◕‿◕)
 
 </details>
 
